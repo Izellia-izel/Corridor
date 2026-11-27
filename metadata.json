@@ -1,0 +1,6 @@
+{
+  "name": "The Dark Corridor: The Maid's House",
+  "description": "A 3D first-person horror survival maze game set inside a mysterious 1,000-level mansion and its dark midnight hallway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
